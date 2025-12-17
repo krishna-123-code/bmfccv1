@@ -1,0 +1,19 @@
+project_id = "felmkymspbhydbhrqxog"
+
+[functions.fetch-budget-rss]
+verify_jwt = false
+
+[functions.fetch-gst-data]
+verify_jwt = false
+
+[functions.fetch-youtube-videos]
+verify_jwt = false
+
+[functions.update-youtube-videos]
+verify_jwt = false
+
+[functions.update-youtube-videos.schedule]
+cron = "0 2 * * *"
+
+[functions.fetch-government-schemes]
+verify_jwt = false
